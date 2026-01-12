@@ -1,8 +1,7 @@
-<h1 align="center">Hi 👋, I'm Willem Wuyts</h1>
+<h1 align="center">Hi, I'm Willem Wuyts</h1>
 <h3 align="center">Student Master of Electronics and ICT Engineering Technology KULeuven</h3>
 
 - 🔭 Github account for school [WuytsW_KUL](https://github.com/WuytsW-KUL)
-
 - 📫 How to reach me **wuytswillem@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
